@@ -1,0 +1,11 @@
+from django.contrib import admin
+from . import models
+# Register your models here.
+
+from.models import Category,Product
+
+# Register your models here.
+
+admin.site.register(models.Product),
+
+admin.site.register(models.Category)
